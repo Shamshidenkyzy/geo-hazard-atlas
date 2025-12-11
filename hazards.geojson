@@ -1,0 +1,47 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "landslide",
+        "title": "Демо оползень"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.95,
+          43.25
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "flood",
+        "title": "Демо наводнение"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.96,
+          43.26
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "quake",
+        "title": "Демо землетрясение"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.94,
+          43.24
+        ]
+      }
+    }
+  ]
+}

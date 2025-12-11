@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Geo‑Hazard Atlas</title>
+  <link rel="stylesheet" href="assets/css/reset.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script defer src="assets/js/config.js"></script>
+  <script defer src="assets/js/map.js"></script>
+  <script defer src="assets/js/ui.js"></script>
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body>
+  <div id="app">
+    <div id="map"></div>
+    <aside id="sidebar">
+      <h1>Geo‑Hazard Atlas</h1>
+      <input id="search" placeholder="Поиск...">
+      <select id="filter">
+        <option value="all">Все</option>
+        <option value="landslide">Оползни</option>
+        <option value="flood">Наводнения</option>
+        <option value="quake">Землетрясения</option>
+      </select>
+      <form id="contact">
+        <input name="name" placeholder="Имя">
+        <input name="email" placeholder="Email">
+        <textarea name="message" placeholder="Сообщение"></textarea>
+        <button>Отправить</button>
+      </form>
+    </aside>
+  </div>
+</body>
+</html>
